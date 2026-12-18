@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="images/avatar%20git.png" width="150" style="border-radius: 50%; border: 3px solid #2E5090;" alt="avatar" />
+<img src="images/avatar%20git.png" width="150" style="border-radius: 50%; border: 3px solid #B8754B;" alt="avatar" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?lines=Hi,+I'm+Ayyan+Zubair;Full+Stack+Web+Developer+|+CS+Undergrad&font=Fira+Code&center=true&width=500&height=80&duration=4000&pause=1000&color=7CB9E8&multiline=true)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?lines=Hi,+I'm+Ayyan+Zubair;Full+Stack+Web+Developer+|+CS+Undergrad&font=Fira+Code&center=true&width=500&height=80&duration=4000&pause=1000&color=B8754B&multiline=true)](https://git.io/typing-svg)
 
 <br/>
 
@@ -67,10 +67,10 @@ Computer Science undergraduate at **NUML Islamabad** with a passion for building
 
 <img src="https://skillicons.dev/icons?i=nodejs,express&perline=2" alt="backend" />
 
-![REST APIs](https://img.shields.io/badge/REST_APIs-4682B4?style=flat&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
-![OAuth](https://img.shields.io/badge/OAuth-2E5090?style=flat&logoColor=white)
-![Passport.js](https://img.shields.io/badge/Passport.js-34E0A1?style=flat&logo=passport&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-B8754B?style=flat&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-43251F?style=flat&logo=jsonwebtokens&logoColor=white)
+![OAuth](https://img.shields.io/badge/OAuth-8C4145?style=flat&logoColor=white)
+![Passport.js](https://img.shields.io/badge/Passport.js-B8754B?style=flat&logo=passport&logoColor=white)
 
 </td>
 <td align="center" width="25%">
@@ -79,8 +79,8 @@ Computer Science undergraduate at **NUML Islamabad** with a passion for building
 
 <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&perline=3" alt="databases" />
 
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=flat&logo=mongoose&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat&logo=typeorm&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-682F35?style=flat&logo=mongoose&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-8C4145?style=flat&logo=typeorm&logoColor=white)
 
 </td>
 <td align="center" width="25%">
@@ -89,7 +89,7 @@ Computer Science undergraduate at **NUML Islamabad** with a passion for building
 
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,postman,vscode&perline=6" alt="tools" />
 
-![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat&logo=yaml&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-682F35?style=flat&logo=yaml&logoColor=white)
 
 </td>
 </tr>
@@ -144,14 +144,14 @@ Modern interfaces, UI/UX experimentation, and interactive/3D web experiences.
 
 <div align="center">
 
-![Backend Architecture](https://img.shields.io/badge/Backend_Architecture-2E5090?style=flat-square)
-![Scalable Systems](https://img.shields.io/badge/Scalable_Systems-4682B4?style=flat-square)
-![Cloud Deployment](https://img.shields.io/badge/Cloud_Deployment-7CB9E8?style=flat-square)
-![API Design](https://img.shields.io/badge/API_Design-2E5090?style=flat-square)
-![Database Architecture](https://img.shields.io/badge/Database_Architecture-4682B4?style=flat-square)
-![Modern Engineering](https://img.shields.io/badge/Modern_Engineering-7CB9E8?style=flat-square)
-![Developer Tooling](https://img.shields.io/badge/Developer_Tooling-2E5090?style=flat-square)
-![Production Apps](https://img.shields.io/badge/Production_Apps-4682B4?style=flat-square)
+![Backend Architecture](https://img.shields.io/badge/Backend_Architecture-B8754B?style=flat-square)
+![Scalable Systems](https://img.shields.io/badge/Scalable_Systems-8C4145?style=flat-square)
+![Cloud Deployment](https://img.shields.io/badge/Cloud_Deployment-682F35?style=flat-square)
+![API Design](https://img.shields.io/badge/API_Design-B8754B?style=flat-square)
+![Database Architecture](https://img.shields.io/badge/Database_Architecture-8C4145?style=flat-square)
+![Modern Engineering](https://img.shields.io/badge/Modern_Engineering-682F35?style=flat-square)
+![Developer Tooling](https://img.shields.io/badge/Developer_Tooling-B8754B?style=flat-square)
+![Production Apps](https://img.shields.io/badge/Production_Apps-8C4145?style=flat-square)
 
 </div>
 
@@ -171,11 +171,11 @@ Modern interfaces, UI/UX experimentation, and interactive/3D web experiences.
 <tr>
 <td width="66%">
 
-<img src="https://github-readme-stats-ten-sigma.vercel.app/api?username=ayyanzubair729&show_icons=true&theme=tokyonight&hide_border=true" width="100%" alt="stats" />
+<img src="https://github-readme-stats-ten-sigma.vercel.app/api?username=ayyanzubair729&show_icons=true&bg_color=211714&title_color=B8754B&icon_color=B8754B&text_color=D5B995&border_color=8C4145&hide_border=true" width="100%" alt="stats" />
 
 <br/>
 
-<img src="https://github-readme-stats-ten-sigma.vercel.app/api/top-langs/?username=ayyanzubair729&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="languages" />
+<img src="https://github-readme-stats-ten-sigma.vercel.app/api/top-langs/?username=ayyanzubair729&layout=compact&bg_color=211714&title_color=B8754B&text_color=D5B995&border_color=8C4145&hide_border=true" width="100%" alt="languages" />
 
 </td>
 <td width="34%" align="center" valign="middle">
@@ -196,7 +196,7 @@ Modern interfaces, UI/UX experimentation, and interactive/3D web experiences.
 <tr>
 <td width="66%">
 
-<img src="https://ghstats.dev/api/card?username=ayyanzubair729&bg=162447&text=7CB9E8&title_color=4682B4&icon_color=4682B4&border_color=2E5090&hide_border=true&size=compact" width="100%" alt="streak stats" />
+<img src="https://streak-stats.demolab.com?user=ayyanzubair729&hide_border=true&background=211714&border=8C4145&stroke=8C4145&ring=B8754B&fire=B8754B&currStreakNum=D5B995&sideNums=D5B995&currStreakLabel=B8754B&sideLabels=D5B995&dates=8C4145" width="100%" alt="streak stats" />
 
 </td>
 <td width="34%" align="center" valign="middle">
@@ -297,9 +297,9 @@ AI-Powered Healthcare Website providing intelligent, accessible, and user-friend
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-2D222F?style=for-the-badge&logo=vercel&logoColor=7CB9E8&labelColor=4682B4&color=2D222F)](https://ayyan-zubair.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2D222F?style=for-the-badge&logo=linkedin&logoColor=7CB9E8&labelColor=4682B4&color=2D222F)](https://www.linkedin.com/in/ayyan-zubair-b4aba3328/)
-[![GitHub](https://img.shields.io/badge/GitHub-2D222F?style=for-the-badge&logo=github&logoColor=7CB9E8&labelColor=4682B4&color=2D222F)](https://github.com/ayyanzubair729)
+[![Portfolio](https://img.shields.io/badge/Portfolio-211714?style=for-the-badge&logo=vercel&logoColor=D5B995&labelColor=8C4145&color=211714)](https://ayyan-zubair.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-211714?style=for-the-badge&logo=linkedin&logoColor=D5B995&labelColor=8C4145&color=211714)](https://www.linkedin.com/in/ayyan-zubair-b4aba3328/)
+[![GitHub](https://img.shields.io/badge/GitHub-211714?style=for-the-badge&logo=github&logoColor=D5B995&labelColor=8C4145&color=211714)](https://github.com/ayyanzubair729)
 
 </div>
 

@@ -1,4 +1,4 @@
-name: Update Activity Graph
+name: Update Profile Assets
 
 on:
   schedule:
@@ -19,9 +19,17 @@ jobs:
         uses: maurodesouza/github-readme-activity-graph-action@v1
         with:
           username: ${{ github.repository_owner }}
-          options: bg_color=1B0C1A&color=4682B4&line=7CB9E8&point=7CB9E8&area_color=2E5090&area=true&hide_border=true
+          options: bg_color=211714&color=B8754B&line=B8754B&point=D5B995&area_color=682F35&area=true&hide_border=true
           output_path: dist/activity-graph.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=B8754B&color_dots=43251F,682F35,8C4145,B8754B,D5B995&color_background=211714
+            dist/github-contribution-grid-snake-dark.svg?color_snake=B8754B&color_dots=43251F,682F35,8C4145,B8754B,D5B995&color_background=211714
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
