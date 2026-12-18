@@ -2,7 +2,7 @@
 
 <img src="images/avatar%20git.png" width="150" style="border-radius: 50%; border: 3px solid #B8754B;" alt="avatar" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?lines=Hi,+I'm+Ayyan+Zubair;Full+Stack+Web+Developer+|+CS+Undergrad&font=Fira+Code&center=true&width=500&height=80&duration=4000&pause=1000&color=B8754B&multiline=true)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?lines=Hi,+I'm+Ayyan+Zubair;Full+Stack+Web+Developer+|+CS+Undergrad&font=Nunito&weight=800&center=true&width=500&height=80&duration=4000&pause=1000&color=B8754B&multiline=true)](https://git.io/typing-svg)
 
 <br/>
 
